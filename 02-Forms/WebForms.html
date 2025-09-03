@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+
+<html lang="ru" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>WebForms</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body class="light">
+    <div id="header">
+        Header
+        <span id="mouse"></span>
+        <div style="display:flex; justify-content:space-between; margin: 0 2%;">
+            <input type="number" id="delay" value="1" min="0" max="10" style="width:40%" ; />
+            <div id="switch-background" onclick="SwitchBackground()"></div>
+        </div>
+    </div>
+    <h1>Webforms</h1>
+    <form action="handler.php" method="post">
+        <label for="base">Основание степени</label>
+        <input type="number" min="0" id="base" onchange="Power()">
+        <br>
+        <label for="exponent">Показатель степени</label>
+        <input type="number" min="0" id="exponent" onchange="Power()">
+        <br>
+        <div id="power"></div>
+    </form>
+    <script src="functions.js">
+
+    </script>
+</body>
+
+</html>
